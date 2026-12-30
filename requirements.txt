@@ -1,0 +1,2 @@
+# DocuMind - Project Dependencies
+# Dependencies will be added as implementation begins.
